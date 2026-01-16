@@ -1,0 +1,10 @@
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\bin\Debug\Pedra, Papel e Tesoura.exe.config
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\bin\Debug\Pedra, Papel e Tesoura.exe
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\bin\Debug\Pedra, Papel e Tesoura.pdb
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra, Papel e Tesoura.csproj.AssemblyReference.cache
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra__Papel_e_Tesoura.Properties.Resources.resources
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra, Papel e Tesoura.csproj.GenerateResource.cache
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra, Papel e Tesoura.csproj.CoreCompileInputs.cache
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra, Papel e Tesoura.exe
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra, Papel e Tesoura.pdb
+C:\Users\Pierry\source\repos\Pedra, Papel e Tesoura\Pedra, Papel e Tesoura\obj\Debug\Pedra__Papel_e_Tesoura.Form1.resources
